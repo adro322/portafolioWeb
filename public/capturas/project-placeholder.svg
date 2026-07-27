@@ -1,0 +1,11 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder para proyecto">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="40" fill="url(#bg)" />
+  <text x="50%" y="42%" dominant-baseline="middle" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="56">Proyecto sin captura</text>
+  <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="32">Actualiza esta imagen en /public/capturas</text>
+</svg>
