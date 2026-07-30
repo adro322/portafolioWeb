@@ -21,18 +21,18 @@ export function Hero() {
     >
        <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 relative z-10 pointer-events-none">
         {/* Contenedor interno para reactivar los clics solo en el contenido */}
-        <div className="pointer-events-auto">
+        <div className="pointer-events-auto flex flex-col items-start text-left">
           <motion.span
             initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium text-primary"
+            className="inline-flex items-center gap-2 self-start rounded-full bg-primary/95 px-3 py-1 text-xs font-medium text-white shadow-sm mb-3"
           >
-            <Sparkles className="size-3.5" />
+            <Sparkles className="size-3.5 text-white" />
             {t.badge}
             <span className="relative flex size-2">
-              <span className="absolute inline-flex size-full animate-ping rounded-full bg-primary/70" />
-              <span className="relative inline-flex size-2 rounded-full bg-primary" />
+              <span className="absolute inline-flex size-full animate-ping rounded-full bg-white/80" />
+              <span className="relative inline-flex size-2 rounded-full bg-white" />
             </span>
           </motion.span>
 
@@ -40,7 +40,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="mt-6 text-balance text-5xl font-bold tracking-tight sm:text-6xl md:text-7xl"
+            className="mt-6 inline-block max-w-4xl rounded-2xl border border-white/10 bg-background/30 px-4 py-3 text-balance text-5xl font-black tracking-tight text-foreground shadow-lg shadow-black/20 backdrop-blur-sm sm:text-6xl md:text-7xl"
           >
             <DecryptedText
               text="Adriano Zuloaga"
@@ -54,9 +54,9 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
-            className="mt-4 min-h-10 font-mono text-base text-primary sm:text-lg md:text-xl"
+            className="mt-4 inline-flex min-h-10 items-center rounded-xl border border-white/10 bg-background/30 px-3 py-2 font-mono text-base font-semibold text-foreground/95 shadow-sm shadow-black/10 backdrop-blur-sm sm:text-lg md:text-xl"
           >
-            <span className="text-muted-foreground">{'> '}</span>
+            <span className="text-primary">{'> '}</span>
             <DecryptedText
               text={t.subtitle}
               animateOn="view"
@@ -70,7 +70,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.7, delay: 0.5 }}
-            className="mt-6 max-w-2xl text-pretty leading-relaxed text-muted-foreground"
+            className="mt-6 max-w-2xl text-pretty leading-relaxed text-foreground/90"
           >
             {t.desc}
           </motion.p>
@@ -88,14 +88,6 @@ export function Hero() {
               {t.viewProjects}
               <ArrowDown className="size-4 transition-transform group-hover:translate-x-1" />
             </button>
-            <a
-              href="/cv-adriano-zuloaga.pdf"
-              download
-              className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-5 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
-            >
-              <Download className="size-4" />
-              {t.downloadCv}
-            </a>
           </motion.div>
         </div>
       </div>

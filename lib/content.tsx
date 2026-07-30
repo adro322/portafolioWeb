@@ -260,14 +260,14 @@ export const T = {
       badge: 'Disponible para prácticas',
       subtitle:
         'Estudiante de Ingeniería de Sistemas | Software, Datos & Tecnología',
-      desc: 'Estudiante de 7mo ciclo (Décimo Superior). Bases sólidas en desarrollo de software, expandiendo mi perfil hacia infraestructura, ciberseguridad y análisis de datos. Autodidacta y responsable.',
+      desc: 'Estudiante de 8vo ciclo (Quinto/Décimo Superior). Bases sólidas en desarrollo de software, expandiendo mi perfil hacia infraestructura, ciberseguridad y análisis de datos. Autodidacta y responsable.',
       viewProjects: 'Ver Proyectos',
       downloadCv: 'Descargar CV',
     },
     about: {
       tag: 'Sobre mí',
       title: 'Formación & Experiencia',
-      p1: 'Curso mis estudios de Ingeniería de Sistemas en la Universidad Tecnológica del Perú (UTP), manteniendo un desempeño de Décimo Superior. Me apasiona construir software sólido y, a la par, expandir mi perfil hacia datos, redes y ciberseguridad.',
+      p1: 'Curso mis estudios de Ingeniería de Sistemas en la Universidad Tecnológica del Perú (UTP), manteniendo un desempeño de Quinto/Décimo Superior. Me apasiona construir software sólido y, a la par, expandir mi perfil hacia datos, redes y ciberseguridad.',
       p2: 'Mi objetivo es convertirme en un ingeniero integral capaz de moverse entre el desarrollo, la infraestructura y el análisis de datos.',
       timelineTitle: 'Experiencia (Habilidades blandas)',
     },
@@ -308,14 +308,14 @@ export const T = {
       badge: 'Available for internships',
       subtitle:
         'Systems Engineering Student | Software, Data & Technology',
-      desc: '7th-semester student (Top Decile). Solid foundations in software development, expanding my profile toward infrastructure, cybersecurity and data analysis. Self-taught and responsible.',
+      desc: '8th-semester student (Fifth/Tenth Decile). Solid foundations in software development, expanding my profile toward infrastructure, cybersecurity and data analysis. Self-taught and responsible.',
       viewProjects: 'View Projects',
       downloadCv: 'Download CV',
     },
     about: {
       tag: 'About me',
       title: 'Education & Experience',
-      p1: 'I am studying Systems Engineering at Universidad Tecnológica del Perú (UTP), keeping a top-decile performance. I am passionate about building solid software while expanding my profile toward data, networking and cybersecurity.',
+      p1: 'I am studying Systems Engineering at Universidad Tecnológica del Perú (UTP), keeping a fifth/tenth decile performance. I am passionate about building solid software while expanding my profile toward data, networking and cybersecurity.',
       p2: 'My goal is to become a well-rounded engineer able to move between development, infrastructure and data analysis.',
       timelineTitle: 'Experience (Soft skills)',
     },
