@@ -63,7 +63,7 @@ export function Projects() {
                 <div className="relative flex aspect-video items-center justify-center overflow-hidden rounded-xl ring-1 ring-border bg-card">
                     <img
                         src={project.image}
-                        alt={project.title}
+                        alt={project[lang].title}
                         className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                         onError={(event) => {
                           const target = event.currentTarget
@@ -136,7 +136,7 @@ export function Projects() {
             {PROJECTS.map((p, i) => (
               <button
                 key={p.id}
-                aria-label={p.title}
+                aria-label={p.es.title}
                 onClick={() => setState(([prev]) => [i, i > prev ? 1 : -1])}
                 className={`h-2 rounded-full transition-all ${
                   i === index ? 'w-6 bg-primary' : 'w-2 bg-border'
