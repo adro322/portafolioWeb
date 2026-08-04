@@ -181,7 +181,9 @@ export const CERTIFICATIONS = [
   {
     id: 'bigdata',
     issuer: 'CTIC UNI',
-    link: 'https://drive.google.com/file/d/TU_ID_DE_DRIVE_BIGDATA/view?usp=sharing',
+    link: 'https://drive.google.com/file/d/1oBiK0jMlqnkh4V0SJHCN_qzvYePp9MFD/view?usp=drive_link',
+    previewImage: '/certificados/bigdata.png',
+
     es: { 
       title: 'Ciencia de Datos 2: Big Data 9na Edición', 
       desc: 'Formación avanzada en procesamiento, análisis y gestión de grandes volúmenes de datos (Big Data).' 
@@ -195,6 +197,7 @@ export const CERTIFICATIONS = [
     id: 'ethical',
     issuer: 'CTIC UNI',
     link: 'https://drive.google.com/file/d/TU_ID_DE_DRIVE_ETHICAL/view?usp=sharing',
+    /*previewImage: '/certificados/ethical.png',*/
     es: { 
       title: 'Ciberseguridad: Ethical Hacking (C|EH) 9na Edición', 
       desc: 'Fundamentos de ciberseguridad ofensiva, pruebas de penetración y protección de sistemas.' 
