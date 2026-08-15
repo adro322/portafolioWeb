@@ -196,8 +196,8 @@ export const CERTIFICATIONS = [
   {
     id: 'ethical',
     issuer: 'CTIC UNI',
-    link: 'https://drive.google.com/file/d/TU_ID_DE_DRIVE_ETHICAL/view?usp=sharing',
-    /*previewImage: '/certificados/ethical.png',*/
+    link: 'https://drive.google.com/file/d/1IM5xjIGTTQMgxDqA3wH0S6T-6dVxpvGN/view?usp=sharing',
+    previewImage: '/certificados/ethicalhacking.png',
     es: { 
       title: 'Ciberseguridad: Ethical Hacking (C|EH) 9na Edición', 
       desc: 'Fundamentos de ciberseguridad ofensiva, pruebas de penetración y protección de sistemas.' 
