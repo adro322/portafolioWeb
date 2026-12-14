@@ -132,7 +132,7 @@ export const PROJECTS = [
       desc: 'Full Stack MVC web system for barbershop operational and financial management, featuring JWT authentication, role-based access, automated inventory, and Excel reports.' 
     },
     code: 'https://github.com/adro322/barber-system',
-    demo: 'https://barberves-deko451s-projects.vercel.app/',
+    demo: 'https://barber-system-ten.vercel.app/',
   },
   {
     id: 'spotify',
