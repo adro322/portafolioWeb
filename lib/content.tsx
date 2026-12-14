@@ -103,6 +103,22 @@ export const TIMELINE = [
 
 export const PROJECTS = [
   {
+    id: 'perubus',
+    stack: ['React', 'Spring Boot', 'CSS', 'Java', 'PostgreSQL', 'REST API', 'Docker', 'Git'],
+    accent: 'from-sky-500/20 to-primary/20',
+    image: '/capturas/perubus.png',
+    es: {
+      title: 'PeruBus Cargo - Sistema de Gestión Logística',
+      desc: 'Sistema web para la gestión logística y trazabilidad de encomiendas de PeruBus S.A. Permite registrar y cotizar envíos, emitir comprobantes y etiquetas QR, crear manifiestos de carga por bus y ruta, actualizar estados logísticos y ofrecer a los clientes un portal de autogestión para seguir sus encomiendas.'
+    },
+    en: {
+      title: 'PeruBus Cargo - Logistics Management System',
+      desc: 'Web-based logistics and parcel-tracking system for PeruBus S.A. It supports shipment registration and quotes, receipt and QR-label generation, load manifests by bus and route, logistics status updates, and a self-service portal where customers can track their shipments.'
+    },
+    code: 'https://github.com/adro322/perubus-system',
+    demo: 'https://perubus-frontend.vercel.app/',
+  },
+  {
     id: 'barberia',
     stack: ['React.js', 'Vite', 'Tailwind CSS','Spring Boot', 'Java','PostgreSQL', 'JWT'],
     accent: 'from-amber-500/20 to-primary/20',
